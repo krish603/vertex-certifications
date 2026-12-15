@@ -43,6 +43,10 @@ window.VERTEX_CONFIG = {
     { slug: "project-management", title: "Project Management Services", icon: "clipboard-list", summary: "Independent PMO support for complex programs" },
     { slug: "business-support", title: "Business Support Services", icon: "headset", summary: "Reliable back-office, admin and operations support" },
     { slug: "funding-financial-services", title: "Funding & Financial Services", icon: "landmark", summary: "Startup recognition, MSME, grants and business financing" },
+    { slug: "agri-business-funding", title: "Agri & Agri-Aligned Funding", icon: "sprout", summary: "Loans, subsidies and grants for agri and food businesses" },
+    { slug: "grant-funding", title: "Grant Funding", icon: "hand-coins", summary: "Central and state grants for innovation and growth" },
+    { slug: "debt-funding", title: "Debt Funding", icon: "banknote", summary: "Term loans, working capital and collateral-free credit" },
+    { slug: "investor-funding", title: "Investor Funding", icon: "trending-up", summary: "Investor readiness, pitch and fundraising support" },
   ],
 
   SCHEMES: [
